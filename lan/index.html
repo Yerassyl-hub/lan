@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Современный лендинг с минималистичным дизайном. Узнайте о преимуществах, как это работает, тарифах и многое другое.">
+    <title>Профессиональный лендинг | TailwindCSS</title>
+    <meta property="og:title" content="Профессиональный лендинг | TailwindCSS">
+    <meta property="og:description" content="Современный лендинг с минималистичным дизайном. Узнайте о преимуществах, как это работает, тарифах и многое другое.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://picsum.photos/1200/630">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100 font-sans antialiased">
+    <header class="sticky top-0 z-50 bg-white/80 dark:bg-gray-900/80 backdrop-blur-sm border-b border-gray-200 dark:border-gray-800 shadow-sm">
+        <nav class="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <a href="#" class="text-xl md:text-2xl font-bold text-indigo-600 dark:text-indigo-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-2 py-1">
+                    Brand
+                </a>
+                <div class="hidden sm:flex items-center space-x-1 md:space-x-4 lg:space-x-6">
+                    <a href="#features" class="px-3 py-2 text-sm md:text-base text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg">Features</a>
+                    <a href="#how" class="px-3 py-2 text-sm md:text-base text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg">How</a>
+                    <a href="#gallery" class="px-3 py-2 text-sm md:text-base text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg">Gallery</a>
+                    <a href="#pricing" class="px-3 py-2 text-sm md:text-base text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg">Pricing</a>
+                    <a href="#faq" class="px-3 py-2 text-sm md:text-base text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg">FAQ</a>
+                    <a href="#contact" class="px-3 py-2 text-sm md:text-base text-gray-600 dark:text-gray-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg">Contact</a>
+                </div>
+                <a href="#pricing" class="px-4 py-2 text-sm md:text-base bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition-colors shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                    Get started
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="py-12 md:py-16 lg:py-24">
+            <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
+                <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                    <div class="text-center lg:text-left">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6 leading-tight">
+                            Превратите идеи в
+                            <span class="text-indigo-600 dark:text-indigo-400">реальность</span>
+                        </h1>
+                        <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 mb-8 md:mb-10 max-w-prose mx-auto lg:mx-0">
+                            Современное решение для вашего бизнеса с минималистичным дизайном и профессиональным подходом.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                            <a href="#pricing" class="px-6 py-3 md:px-8 md:py-4 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium transition-all shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 text-center">
+                                Начать работу
+                            </a>
+                            <a href="#features" class="px-6 py-3 md:px-8 md:py-4 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-700 text-gray-900 dark:text-gray-100 rounded-lg font-medium transition-all shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 text-center">
+                                Узнать больше
+                            </a>
+                        </div>
+                    </div>
+                    <div class="mt-8 lg:mt-0">
+                        <div class="aspect-video rounded-2xl overflow-hidden shadow-lg ring-1 ring-gray-200 dark:ring-gray-800">
+                            <img 
+                                src="https://picsum.photos/800/450?random=1" 
+                                alt="Главное изображение продукта" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="py-16 md:py-20 lg:py-24 bg-gray-50 dark:bg-gray-800/50">
+            <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">Преимущества</h2>
+                    <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                        Почему выбирают нас
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 md:p-8 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all min-h-[220px] flex flex-col">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 md:w-7 md:h-7 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-3">Быстро</h3>
+                        <p class="text-gray-600 dark:text-gray-400 flex-grow">Молниеносная производительность и отзывчивость интерфейса для максимального комфорта пользователей.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 md:p-8 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all min-h-[220px] flex flex-col">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 md:w-7 md:h-7 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-3">Безопасно</h3>
+                        <p class="text-gray-600 dark:text-gray-400 flex-grow">Защита данных на высшем уровне с использованием современных методов шифрования и безопасности.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 md:p-8 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all min-h-[220px] flex flex-col">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 md:w-7 md:h-7 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-3">Надёжно</h3>
+                        <p class="text-gray-600 dark:text-gray-400 flex-grow">Стабильная работа без сбоев, гарантирующая непрерывность вашего бизнеса.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 md:p-8 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all min-h-[220px] flex flex-col">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 md:w-7 md:h-7 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-3">Адаптивно</h3>
+                        <p class="text-gray-600 dark:text-gray-400 flex-grow">Идеальное отображение на всех устройствах — от мобильных до десктопов.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 md:p-8 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all min-h-[220px] flex flex-col">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 md:w-7 md:h-7 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-3">Просто</h3>
+                        <p class="text-gray-600 dark:text-gray-400 flex-grow">Интуитивный интерфейс, который не требует обучения и позволяет быстро начать работу.</p>
+                    </div>
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-6 md:p-8 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all min-h-[220px] flex flex-col">
+                        <div class="w-12 h-12 md:w-14 md:h-14 rounded-full bg-indigo-100 dark:bg-indigo-900/30 flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 md:w-7 md:h-7 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-3">Масштабируемо</h3>
+                        <p class="text-gray-600 dark:text-gray-400 flex-grow">Растёт вместе с вашим бизнесом, поддерживая любые объёмы и нагрузки.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how" class="py-16 md:py-20 lg:py-24">
+            <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">Как это работает</h2>
+                    <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                        Простой процесс в три шага
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 relative">
+                    <div class="relative text-center">
+                        <div class="flex justify-center mb-6">
+                            <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl md:text-3xl font-bold shadow-lg">
+                                1
+                            </div>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-4">Регистрация</h3>
+                        <p class="text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                            Создайте аккаунт за несколько минут. Простая форма регистрации без сложных проверок.
+                        </p>
+                        <div class="hidden md:block absolute top-10 left-full w-full h-0.5 bg-indigo-200 dark:bg-indigo-900/50 transform translate-x-6 -translate-y-10"></div>
+                    </div>
+                    <div class="relative text-center">
+                        <div class="flex justify-center mb-6">
+                            <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl md:text-3xl font-bold shadow-lg">
+                                2
+                            </div>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-4">Настройка</h3>
+                        <p class="text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                            Настройте параметры под свои нужды. Интуитивный интерфейс поможет разобраться за минуты.
+                        </p>
+                        <div class="hidden md:block absolute top-10 left-full w-full h-0.5 bg-indigo-200 dark:bg-indigo-900/50 transform translate-x-6 -translate-y-10"></div>
+                    </div>
+                    <div class="relative text-center">
+                        <div class="flex justify-center mb-6">
+                            <div class="w-16 h-16 md:w-20 md:h-20 rounded-full bg-indigo-600 text-white flex items-center justify-center text-2xl md:text-3xl font-bold shadow-lg">
+                                3
+                            </div>
+                        </div>
+                        <h3 class="text-xl md:text-2xl font-semibold mb-4">Запуск</h3>
+                        <p class="text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                            Начните использовать все возможности платформы. Получите доступ к инструментам сразу после настройки.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-16 md:py-20 lg:py-24 bg-gray-50 dark:bg-gray-800/50">
+            <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">Галерея</h2>
+                    <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                        Посмотрите на наши работы
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                    <div class="relative group rounded-2xl overflow-hidden ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <div class="aspect-[4/3] relative">
+                            <img 
+                                src="https://picsum.photos/600/450?random=2" 
+                                alt="Пример работы 1" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <button class="absolute top-3 right-3 opacity-80 hover:opacity-100 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-full p-2 bg-white/90 dark:bg-gray-900/90" aria-label="Добавить в избранное">
+                                <svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="p-4 bg-white dark:bg-gray-900">
+                            <p class="font-medium text-gray-900 dark:text-gray-100">Проект 1</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Описание проекта</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-2xl overflow-hidden ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <div class="aspect-[4/3] relative">
+                            <img 
+                                src="https://picsum.photos/600/450?random=3" 
+                                alt="Пример работы 2" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <button class="absolute top-3 right-3 opacity-80 hover:opacity-100 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-full p-2 bg-white/90 dark:bg-gray-900/90" aria-label="Добавить в избранное">
+                                <svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="p-4 bg-white dark:bg-gray-900">
+                            <p class="font-medium text-gray-900 dark:text-gray-100">Проект 2</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Описание проекта</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-2xl overflow-hidden ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <div class="aspect-[4/3] relative">
+                            <img 
+                                src="https://picsum.photos/600/450?random=4" 
+                                alt="Пример работы 3" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <button class="absolute top-3 right-3 opacity-80 hover:opacity-100 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-full p-2 bg-white/90 dark:bg-gray-900/90" aria-label="Добавить в избранное">
+                                <svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="p-4 bg-white dark:bg-gray-900">
+                            <p class="font-medium text-gray-900 dark:text-gray-100">Проект 3</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Описание проекта</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-2xl overflow-hidden ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <div class="aspect-[4/3] relative">
+                            <img 
+                                src="https://picsum.photos/600/450?random=5" 
+                                alt="Пример работы 4" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <button class="absolute top-3 right-3 opacity-80 hover:opacity-100 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-full p-2 bg-white/90 dark:bg-gray-900/90" aria-label="Добавить в избранное">
+                                <svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="p-4 bg-white dark:bg-gray-900">
+                            <p class="font-medium text-gray-900 dark:text-gray-100">Проект 4</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Описание проекта</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-2xl overflow-hidden ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <div class="aspect-[4/3] relative">
+                            <img 
+                                src="https://picsum.photos/600/450?random=6" 
+                                alt="Пример работы 5" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <button class="absolute top-3 right-3 opacity-80 hover:opacity-100 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-full p-2 bg-white/90 dark:bg-gray-900/90" aria-label="Добавить в избранное">
+                                <svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="p-4 bg-white dark:bg-gray-900">
+                            <p class="font-medium text-gray-900 dark:text-gray-100">Проект 5</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Описание проекта</p>
+                        </div>
+                    </div>
+                    <div class="relative group rounded-2xl overflow-hidden ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <div class="aspect-[4/3] relative">
+                            <img 
+                                src="https://picsum.photos/600/450?random=7" 
+                                alt="Пример работы 6" 
+                                class="w-full h-full object-cover"
+                                loading="lazy"
+                                decoding="async"
+                            >
+                            <button class="absolute top-3 right-3 opacity-80 hover:opacity-100 transition-opacity focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-full p-2 bg-white/90 dark:bg-gray-900/90" aria-label="Добавить в избранное">
+                                <svg class="w-5 h-5 text-red-500" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd"></path>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="p-4 bg-white dark:bg-gray-900">
+                            <p class="font-medium text-gray-900 dark:text-gray-100">Проект 6</p>
+                            <p class="text-sm text-gray-600 dark:text-gray-400 mt-1">Описание проекта</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="py-16 md:py-20 lg:py-24">
+            <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">Тарифы</h2>
+                    <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                        Выберите план, который подходит вам
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-8 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all flex flex-col">
+                        <h3 class="text-2xl md:text-3xl font-bold mb-2">Базовый</h3>
+                        <div class="mb-6">
+                            <span class="text-4xl md:text-5xl font-bold">₽0</span>
+                            <span class="text-gray-600 dark:text-gray-400">/месяц</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 flex-grow">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-600 dark:text-gray-400">До 5 проектов</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-600 dark:text-gray-400">Базовая поддержка</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-600 dark:text-gray-400">Основные функции</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="block w-full px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium text-center transition-colors shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                            Начать бесплатно
+                        </a>
+                    </div>
+                    <div class="bg-white dark:bg-gray-900 rounded-2xl p-8 ring-2 ring-indigo-600 dark:ring-indigo-400 shadow-md hover:shadow-lg transition-all flex flex-col relative">
+                        <div class="absolute top-0 right-0 bg-indigo-600 text-white px-4 py-1 rounded-bl-lg rounded-tr-2xl text-sm font-medium">
+                            Популярный
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold mb-2">Профессиональный</h3>
+                        <div class="mb-6">
+                            <span class="text-4xl md:text-5xl font-bold">₽2,990</span>
+                            <span class="text-gray-600 dark:text-gray-400">/месяц</span>
+                        </div>
+                        <ul class="space-y-4 mb-8 flex-grow">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-600 dark:text-gray-400">Неограниченное количество проектов</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-600 dark:text-gray-400">Приоритетная поддержка 24/7</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-600 dark:text-gray-400">Все функции платформы</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-green-500 mr-3 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                                </svg>
+                                <span class="text-gray-600 dark:text-gray-400">Расширенная аналитика</span>
+                            </li>
+                        </ul>
+                        <a href="#" class="block w-full px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg font-medium text-center transition-colors shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2">
+                            Выбрать план
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="py-16 md:py-20 lg:py-24 bg-gray-50 dark:bg-gray-800/50">
+            <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-4xl">
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3л md:text-4xl lg:text-5xl font-bold mb-4">Частые вопросы</h2>
+                    <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 max-w-prose mx-auto">
+                        Всё, что вы хотели знать
+                    </p>
+                </div>
+                <div class="space-y-4">
+                    <details class="bg-white dark:bg-gray-900 rounded-2xl p-6 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <summary class="cursor-pointer font-semibold text-lg md:text-xl list-none focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-2 py-1 -mx-2 -my-1">
+                            <span class="flex items-center justify-between">
+                                <span>Как начать работу?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 dark:text-gray-400">
+                            Просто зарегистрируйтесь на платформе, заполните базовую информацию и начните создавать свои первые проекты. Весь процесс займёт не более 5 минут.
+                        </p>
+                    </details>
+                    <details class="bg-white dark:bg-gray-900 rounded-2xl p-6 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <summary class="cursor-pointer font-semibold text-lg md:text-xl list-none focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-2 py-1 -mx-2 -my-1">
+                            <span class="flex items-center justify-between">
+                                <span>Какие методы оплаты доступны?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 dark:text-gray-400">
+                            Мы принимаем банковские карты, электронные кошельки и банковские переводы. Все платежи защищены и обрабатываются через безопасные платёжные системы.
+                        </p>
+                    </details>
+                    <details class="bg-white dark:bg-gray-900 rounded-2xl p-6 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <summary class="cursor-pointer font-semibold text-lg md:text-xl list-none focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-2 py-1 -mx-2 -my-1">
+                            <span class="flex items-center justify-between">
+                                <span>Можно ли изменить тариф позже?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 dark:text-gray-400">
+                            Да, вы можете изменить тариф в любой момент. При переходе на более дорогой план, изменения вступают в силу немедленно. При переходе на более дешёвый — в начале следующего платёжного периода.
+                        </p>
+                    </details>
+                    <details class="bg-white dark:bg-gray-900 rounded-2xl p-6 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <summary class="cursor-pointer font-semibold text-lg md:text-xl list-none focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-2 py-1 -mx-2 -my-1">
+                            <span class="flex items-center justify-between">
+                                <span>Есть ли мобильное приложение?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 dark:text-gray-400">
+                            На данный момент доступна веб-версия, которая полностью адаптирована для мобильных устройств. Мобильное приложение находится в разработке и будет доступно в ближайшее время.
+                        </p>
+                    </details>
+                    <details class="bg-white dark:bg-gray-900 rounded-2xl p-6 ring-1 ring-gray-200 dark:ring-gray-800 shadow-sm hover:shadow-md transition-all">
+                        <summary class="cursor-pointer font-semibold text-lg md:text-xl list-none focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-2 py-1 -mx-2 -my-1">
+                            <span class="flex items-center justify-between">
+                                <span>Как работает поддержка?</span>
+                                <svg class="w-5 h-5 text-gray-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                </svg>
+                            </span>
+                        </summary>
+                        <p class="mt-4 text-gray-600 dark:text-gray-400">
+                            На бесплатном тарифе доступна базовая поддержка через email. На профессиональном тарифе — приоритетная поддержка 24/7 через чат, email и телефон с гарантией ответа в течение часа.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact" class="py-12 md:py-16 bg-gray-900 dark:bg-black text-gray-300">
+            <div class="container mx-auto px-4 md:px-6 lg:px-8 max-w-7xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-8 md:mb-12">
+                    <div>
+                        <h3 class="text-xl md:text-2xl font-bold text-white mb-4">Brand</h3>
+                        <p class="text-gray-400 mb-4">
+                            Современное решение для вашего бизнеса с минималистичным дизайном.
+                        </p>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg p-1" aria-label="Twitter">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg p-1" aria-label="GitHub">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-indigo-400 transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg p-1" aria-label="LinkedIn">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Продукт</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#features" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">Features</a></li>
+                            <li><a href="#pricing" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">Pricing</a></li>
+                            <li><a href="#gallery" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">Gallery</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Компания</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">О нас</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">Блог</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">Карьера</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-semibold text-white mb-4">Поддержка</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#faq" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">FAQ</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">Документация</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 rounded-lg px-1">Контакты</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-t border-gray-800 pt-8 text-center text-gray-400 text-sm">
+                    <p>&copy; 2024 Brand. Все права защищены.</p>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <style>
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+        details summary::marker {
+            display: none;
+        }
+        details[open] summary svg {
+            transform: rotate(180deg);
+        }
+    </style>
+</body>
+</html>
